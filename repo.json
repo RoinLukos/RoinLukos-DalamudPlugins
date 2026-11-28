@@ -1,0 +1,33 @@
+
+[
+  {
+    "Author": "RoinLukos",
+    "Name": "FF14PlayerCounter",
+    "InternalName": "FF14PlayerCounter",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Displays the number of other players in the current area in the game's native DTR system information bar. The player character is excluded.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RoinLukos/FF14PlayerCounter",
+    "Tags": [
+      "player",
+      "counter",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Display other players count in DTR bar",
+    "Changelog": "- Initial release\n- Display the number of other players in the current area\n- Exclude the local player and improve DTR entry naming",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/RoinLukos/FF14PlayerCounter/releases/download/v0.1.0/FF14PlayerCounter.zip",
+    "DownloadLinkUpdate": "https://github.com/RoinLukos/FF14PlayerCounter/releases/download/v0.1.0/FF14PlayerCounter.zip",
+    "LastUpdate": "1795840245",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
